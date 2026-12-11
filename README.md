@@ -21,6 +21,12 @@
 | 活动灯 | LED1 上电约 20 Hz 快闪约 300 ms。下游 SWD 读写期间快闪，末次活动后延续约 250 ms |
 | 探针固件烧录 | WCH‑LinkE，以 RISC‑V SDI 模式连接板上四针 CHLINK |
 
+## 嘉立创 EDA 硬件源文件
+
+[下载原理图和 PCB 工程（.epro2）](hardware/3cny-ch32x035-daplink.epro2)。这份工程对应上图实物与本仓库的固件引脚定义。
+
+下载后，在嘉立创 EDA 专业版选择 **文件 → 导入 → 嘉立创 EDA（专业版）**，选中 `.epro2` 工程即可查看和编辑原理图及 PCB。[嘉立创 EDA 专业版导入指南](https://prodocs.lceda.cn/cn/import-export/import-lceda-pro/)
+
 ## 接线
 
 ### 给 ARM 目标板下载和调试
